@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ *  PROGRAM: RemoveSpaces
+ *  AUTHOR: Andrew Bustos
+ *  DESCRIPTION:
+ *      This Java program reads text from a file named "sample.txt",
+ *      removes all spaces from the text, and then:
+ *          1. Saves the modified text (without spaces) to "no_spaces.txt"
+ *          2. Displays the modified text in the console
+ *
+ *  PURPOSE:
+ *      This project simulates a real-world scenario in which important
+ *      narrative data lost its spaces — similar to the Columbia College case.
+ *      It demonstrates how easily meaning can be lost when spacing is removed.
+ *
+ * ------------------------------------------------------------
+ *  HOW TO USE:
+ *  1. Locate the file named "sample.txt" in your IntelliJ project folder.
+ *  2. Open "sample.txt" and type any sentence or paragraph you want.
+ *     Example:
+ *         The expertsexchange ideas freely.
+ *
+ *     You can change this sentence at any time — the program will use
+ *     whatever text is currently inside "sample.txt".
+ *
+ *  3. Save "sample.txt" after typing your text.
+ *
+ *  4. Run this program (Main.java) in IntelliJ.
+ *     The program will:
+ *         - Read your text from sample.txt
+ *         - Remove all spaces
+ *         - Save the result as "no_spaces.txt"
+ *         - Display the no-space text in the console
+ *
+ *  5. Check the output:
+ *         - Look at the IntelliJ console window for the text without spaces.
+ *         - Open "no_spaces.txt" to see the saved version.
+ *
+ * ------------------------------------------------------------
+ *  EXAMPLE:
+ *      If sample.txt contains:
+ *          Now here is an example of a hard sentence to fix.
+ *
+ *      The output will show:
+ *          All spaces have been removed and saved to no_spaces.txt
+ *
+ *          Here is the text without spaces:
+ *          Nowhereisanexampleofahardsentencetofix.
+ * ------------------------------------------------------------
+ */
